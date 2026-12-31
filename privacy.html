@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — StepMark Browser Extension</title>
+  <style>
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #f8fafc; color: #0f172a; line-height: 1.7; }
+    .wrap { max-width: 780px; margin: 0 auto; padding: 48px 22px 72px; }
+    .card { background: #fff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 34px; box-shadow: 0 6px 24px rgba(15,23,42,0.04); }
+    h1 { margin: 0 0 6px; font-size: 2rem; }
+    .updated { color: #64748b; font-size: 0.9rem; margin-bottom: 24px; }
+    h2 { margin-top: 28px; font-size: 1.2rem; color: #1e293b; }
+    ul { padding-left: 20px; }
+    a { color: #4f46e5; }
+    .back { display: inline-block; margin-bottom: 18px; text-decoration: none; font-weight: 600; font-size: 0.92rem; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <a class="back" href="index.html">← Back to StepMark</a>
+    <article class="card">
+      <h1>Privacy Policy for StepMark</h1>
+      <div class="updated">Last updated: December 31, 2026</div>
+
+      <p><strong>StepMark</strong> ("the Extension") is a local-first browser extension (compatible with Microsoft Edge and Google Chrome) that helps users record browser workflows and turn them into step-by-step SOP guides. Protecting your privacy is the core design principle of StepMark.</p>
+
+      <h2>1. Zero Collection of Screenshots or Guide Content</h2>
+      <p>We do <strong>not</strong> collect, transmit, store, sell, or share your screenshots, page contents, URLs, form inputs, annotations, or exported documents on any remote server. All guides and screenshots are created and stored exclusively inside your own browser's local storage (<code>IndexedDB</code> and <code>chrome.storage.local</code>).</p>
+
+      <h2>2. Automatic Password &amp; Sensitive Input Protection</h2>
+      <p>During recording, StepMark automatically detects password fields and common sensitive inputs (such as password, CVV, verification code, or card number attributes). The actual typed text is <strong>never read, logged, or stored</strong>; only a generic placeholder label (e.g., "Enter password") is saved locally.</p>
+
+      <h2>3. Permanent Local Redaction (Blur)</h2>
+      <p>When you apply privacy blurs inside the StepMark editor, exported PNG, HTML, ZIP, and PDF files bake an irreversible pixel mosaic directly into the image canvas locally before download.</p>
+
+      <h2>4. Permissions Explanation</h2>
+      <ul>
+        <li><code>activeTab</code> &amp; <code>tabs</code>: Used only when you explicitly start a recording to capture the visible tab screenshot and resume the floating HUD across page navigations in the active window.</li>
+        <li><code>scripting</code>: Used to inject the isolated recording HUD and click/input listener only while a recording session is active.</li>
+        <li><code>storage</code> &amp; <code>unlimitedStorage</code>: Used to store your preferences, license status, and local screenshot guides on your own device without hitting the 5 MB quota limit.</li>
+        <li><code>&lt;all_urls&gt;</code>: Required so you can record step-by-step guides on whichever website you choose to document.</li>
+      </ul>
+
+      <h2>5. Optional License Verification</h2>
+      <p>If you choose to activate a paid lifetime license key:</p>
+      <ul>
+        <li><strong>Offline signed keys (<code>SM1.*</code>)</strong> are verified 100% locally using standard Web Crypto (ECDSA P-256) with zero network requests.</li>
+        <li><strong>Online checkout keys</strong> (if enabled via Gumroad or Lemon Squeezy) send only the license key string you manually paste directly to the corresponding payment provider's official verification API (<code>api.gumroad.com</code> or <code>api.lemonsqueezy.com</code>) solely to validate purchase status.</li>
+      </ul>
+
+      <h2>6. No Analytics, Ads, or Trackers</h2>
+      <p>StepMark contains no third-party analytics scripts, advertising SDKs, fingerprinting libraries, or remote code execution.</p>
+
+      <h2>7. Data Deletion</h2>
+      <p>You can delete individual guides anytime inside the StepMark popup or editor, export local JSON backups at will, or remove all stored data immediately by uninstalling the extension from Chrome.</p>
+
+      <h2>8. Contact</h2>
+      <p>If you have any questions about this Privacy Policy, please contact: <a href="mailto:wjw.deadmatch@gmail.com">wjw.deadmatch@gmail.com</a>.</p>
+    </article>
+  </main>
+</body>
+</html>
